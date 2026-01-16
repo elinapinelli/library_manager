@@ -1,0 +1,95 @@
+/* Βασικό reset */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: Arial, sans-serif;
+}
+
+/* Όλα τα body / div backgrounds και text */
+body {
+  background-color: #fce6cf; /* light mode default */
+  color: #000;
+}
+
+/* Dark mode */
+body.dark {
+  background-color: #2f1e0c;
+  color: #fff;
+}
+
+/* Form inputs και κουμπιά */
+input[type="text"],
+input[type="number"] {
+  padding: 8px;
+  border-radius: 5px;
+  border: 1px solid #ccc;
+}
+
+input[type="checkbox"] {
+  width: 16px;
+  height: 16px;
+  cursor: pointer;
+}
+
+button {
+  cursor: pointer;
+  border: none;
+  border-radius: 5px;
+}
+
+/* Κουμπί Aggiungi / Salva */
+form button[type="submit"] {
+  background-color: #8e1f2c;
+  color: white;
+  padding: 6px 12px;
+  height: 36px;
+  align-self: center;
+  flex: 0 0 auto;
+}
+
+/* Λίστα βιβλίων */
+ul {
+  list-style: none;
+  padding: 0;
+}
+
+/* Κάθε βιβλίο */
+li {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 10px;
+  margin-bottom: 8px;
+  border-radius: 8px;
+  background-color: #fff;
+  box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+}
+
+/* Βιβλίο καθυστέρησης */
+li.overdue {
+  background-color: #f8d7da;
+}
+
+/* Κουμπί Prestito */
+button.prestito {
+  padding: 4px 8px;
+  border-radius: 5px;
+  color: white;
+  cursor: pointer;
+}
+
+/* Disponibile label */
+label {
+  display: flex;
+  align-items: center;
+  gap: 5px;
+}
+
+/* Toggle tema */
+header button {
+  background-color: #8e1f2c;
+  color: white;
+  padding: 6px 12px;
+  border-radius: 5px;
+}
